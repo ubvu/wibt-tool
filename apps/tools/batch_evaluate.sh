@@ -88,7 +88,7 @@ for PAPER_SUBDIR in "$PAPERS_DIR"/*; do
             echo "  [Processing] $FILENAME"
             
             # Run the evaluation script
-            if python apps/cli/evaluate.py \
+            if uv run apps/cli/evaluate.py \
                 -sc "$SUBDIR_NAME" \
                 -fc "$SUBDIR_NAME" \
                 -i "$PAPER_FILE" \
