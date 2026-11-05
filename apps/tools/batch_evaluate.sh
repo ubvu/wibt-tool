@@ -73,15 +73,15 @@ for PAPER_SUBDIR in "$PAPERS_DIR"/*; do
 
             if [ ! -f "$SUMMARY_FILE" ]; then
                 echo "  [SKIP] Summary not found for $FILENAME (expected at $SUMMARY_FILE)"
-                ((PROCESSED_COUNT++))
+                PROCESSED_COUNT=$((PROCESSED_COUNT + 1))
                 continue
             fi
 
             # Check if results already exist
             if [ -f "$OUTPUT_JSON" ]; then
                 echo "  [SKIP] Results already exist: $OUTPUT_JSON"
-                ((SKIPPED_COUNT++))
-                ((PROCESSED_COUNT++))
+                SKIPPED_COUNT=$((SKIPPED_COUNT + 1))
+                PROCESSED_COUNT=$((PROCESSED_COUNT + 1))
                 continue
             fi
 
@@ -95,12 +95,12 @@ for PAPER_SUBDIR in "$PAPERS_DIR"/*; do
                 -s "$SUMMARY_FILE" \
                 -oj "$OUTPUT_JSON"; then
                 echo "    [OK] Score saved to $OUTPUT_JSON"
-                ((SUCCESS_COUNT++))
+                SUCCESS_COUNT=$((SUCCESS_COUNT + 1))
             else
                 echo "    [ERROR] Failed to evaluate $FILENAME"
-                ((ERROR_COUNT++))
+                ERROR_COUNT=$((ERROR_COUNT + 1))
             fi
-            ((PROCESSED_COUNT++))
+            PROCESSED_COUNT=$((PROCESSED_COUNT + 1))
         done
     fi
 done
