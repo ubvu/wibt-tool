@@ -126,11 +126,11 @@ def _():
         "introduction" : { 
             "dutch" : """
     # Wetenschap in Begrijpelijke Taal - Tool
-    Met deze tool kun je van een wetenschappelijk artikel eenvoudig een samenvatting in begrijpbaar Nederlands laten maken door open-source taalmodellen (LLMs). Deze tool is ontwikkeld aan de Vrije Universiteit Amsterdam in samenwerking met de KB Nationale Bibliotheek. Het systeem is een transparante multi-agent pipeline die is geëvalueerd met zowel eindgebruikers als wetenschappelijke auteurs, met de prioriteit om de feitelijke betrouwbaarheid van het onderzoek te behouden. Let op: deze samenvatting wordt geproduceerd met behulp van AI. Het is automatisch gegenereerd en kan fouten bevatten.
+    Met deze tool kun je van een wetenschappelijk artikel eenvoudig een samenvatting in begrijpbaar Nederlands laten maken door open-source taalmodellen (LLMs). Deze tool is ontwikkeld aan de Vrije Universiteit Amsterdam in samenwerking met de KB Nationale Bibliotheek. Het systeem is een transparante multi-agent pipeline die is geëvalueerd met zowel eindgebruikers als wetenschappelijke auteurs, met de prioriteit om de feitelijke betrouwbaarheid van het onderzoek te behouden. **Let op**: deze samenvatting wordt geproduceerd met behulp van AI. Het is automatisch gegenereerd en kan fouten bevatten. De oorspronkelijke auteurs hebben de samenvattingen niet geverifieerd.
     """, 
                "english" : """
     # Wetenschap in Begrijpelijke Taal (Science in Understandable Language) - Tool
-    With this tool, you can easily generate a summary of a scientific article in clear and understandable language using open-source large language models (LLMs). This tool was developed at the Vrije Universiteit Amsterdam in collaboration with the KB National Library. The system is a transparent multi-agent pipeline evaluated by both end users and academic authors, prioritizing factuality preservation of the research. Please note: this summary is produced using AI. It is automatically generated and may contain errors. 
+    With this tool, you can easily generate a summary of a scientific article in clear and understandable language using open-source large language models (LLMs). This tool was developed at the Vrije Universiteit Amsterdam in collaboration with the KB National Library. The system is a transparent multi-agent pipeline evaluated by both end users and academic authors, prioritizing factuality preservation of the research. **Please note**: this summary is produced using AI. It is automatically generated and may contain errors. The original authors have not verified the summaries.
     """
         },
         "settings" : { 
