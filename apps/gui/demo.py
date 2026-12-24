@@ -1,6 +1,6 @@
 import marimo
 
-__generated_with = "0.25.1"
+__generated_with = "0.26.1"
 app = marimo.App(width="medium")
 
 
@@ -82,7 +82,6 @@ def _():
 @app.cell
 def _(mo, vu_logo):
     mo.center(mo.md(vu_logo))
-    return
 
 
 @app.cell
@@ -189,11 +188,11 @@ def _():
         "footnote" : {
             "dutch" : """
     ## Meer informatie
-    Dit project is een samenwerking tussen de Vrije Universiteit Amsterdam en de KB Nationale Bibliotheek. Wilt u meer weten over de methode of resultaten? Lees dan onze wetenschappelijke publicatie [DOI] of neem contact op via [email].
+    Dit project is een samenwerking tussen de Vrije Universiteit Amsterdam en de KB Nationale Bibliotheek. Wilt u meer weten over de methode of resultaten? Lees dan onze wetenschappelijke publicatie [DOI](https://doi.org/10.5281/zenodo.25280639) of neem contact op via [email](mailto:g.p.s.frankhuizen@vu.nl).
     """,
             "english" : """
     ## Additional information
-    This project is a collaboration between the Vrije Universiteit Amsterdam and the KB National Library. Would you like to know more about the methodology or results? Read our academic publication [DOI] or contact us at [email].
+    This project is a collaboration between the Vrije Universiteit Amsterdam and the KB National Library. Would you like to know more about the methodology or results? Read our academic publication [DOI](https://doi.org/10.5281/zenodo.25280639) or contact us at [email](mailto:g.p.s.frankhuizen@vu.nl).
     """
         }
         # "" : { "dutch" : "", "english" : ""},
@@ -218,7 +217,6 @@ def _(mo):
 @app.cell
 def _(get_string, language_option, mo):
     mo.center(mo.hstack([mo.md(get_string("language")), language_option]))
-    return
 
 
 @app.cell
@@ -269,6 +267,7 @@ def _(
     for model_name in _model_names:
         val = os.getenv('DEFAULT_' + model_name + '_MODEL', None)
         temp_val = os.getenv('DEFAULT_' + model_name + '_MODEL_TEMP', None)
+        temp_val = float(temp_val) if temp_val != None else None
 
         if val is None:
             match = re.search(r'(\d+)$', model_name)
@@ -318,13 +317,11 @@ def _(
 @app.cell
 def _(get_string, mo):
     mo.md(get_string("introduction"))
-    return
 
 
 @app.cell
 def _(get_string, mo):
     mo.md(get_string("settings"))
-    return
 
 
 @app.cell
@@ -344,7 +341,6 @@ def _(get_string, mo):
 @app.cell
 def _(get_string, mo):
     mo.md(get_string("usage"))
-    return
 
 
 @app.cell
@@ -367,7 +363,6 @@ def _(get_string, mo, os):
 @app.cell
 def _(get_string, mo):
     mo.md(get_string("paper"))
-    return
 
 
 @app.cell
@@ -494,13 +489,11 @@ async def _(
             ]
         )
     _output
-    return
 
 
 @app.cell
 def _(get_string, mo):
     mo.md(get_string("footnote"))
-    return
 
 
 if __name__ == "__main__":
